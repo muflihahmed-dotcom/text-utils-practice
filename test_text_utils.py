@@ -15,3 +15,7 @@ def test_is_palindrome_simple():
 
 def test_is_palindrome_false():
     assert is_palindrome("hello") is False
+
+
+def test_is_palindrome_ignores_case_spaces_and_punctuation():
+    assert is_palindrome("A man, a plan, a canal: Panama") is True
